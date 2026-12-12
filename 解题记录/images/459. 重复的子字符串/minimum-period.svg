@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 270" width="760" height="270">
+  <rect width="760" height="270" fill="#ffffff"/>
+  <text x="380" y="28" text-anchor="middle" font-size="17" font-weight="bold" fill="#222">d = n - next[n] 是最小周期（证明 2）</text>
+  <!-- 字符串：按单元 U 重复 -->
+  <text x="24" y="88" font-size="15" fill="#333">S:</text>
+  <line x1="60" y1="84" x2="700" y2="84" stroke="#333" stroke-width="2"/>
+  <text x="60" y="74" text-anchor="middle" font-size="13" fill="#333">0</text>
+  <text x="700" y="74" text-anchor="middle" font-size="13" fill="#333">n</text>
+  <!-- 重复单元 U：用交替色块划分 d 段 -->
+  <rect x="60" y="78" width="128" height="12" fill="#4a90d9" opacity="0.6"/>
+  <rect x="188" y="78" width="128" height="12" fill="#48bb78" opacity="0.6"/>
+  <rect x="316" y="78" width="128" height="12" fill="#f6ad55" opacity="0.7"/>
+  <rect x="444" y="78" width="128" height="12" fill="#4a90d9" opacity="0.6"/>
+  <rect x="572" y="78" width="128" height="12" fill="#48bb78" opacity="0.6"/>
+  <text x="124" y="112" text-anchor="middle" font-size="12" fill="#2b6cb0">U</text>
+  <text x="252" y="112" text-anchor="middle" font-size="12" fill="#2f855a">U</text>
+  <text x="380" y="112" text-anchor="middle" font-size="12" fill="#c05621">U</text>
+  <text x="508" y="112" text-anchor="middle" font-size="12" fill="#2b6cb0">U</text>
+  <text x="636" y="112" text-anchor="middle" font-size="12" fill="#2f855a">U</text>
+  <text x="380" y="138" text-anchor="middle" font-size="13" fill="#555">s = U + U + U + U + U，单元长度 d，共 n/d 份</text>
+  <!-- 任意周期 p 与最小周期 d 的关系 -->
+  <text x="60" y="182" font-size="14" fill="#333">任取周期 p：</text>
+  <text x="60" y="208" font-size="13" fill="#2b6cb0">· 由证明 1 逆命题，n - p 是相等真前后缀长度</text>
+  <text x="60" y="230" font-size="13" fill="#2b6cb0">· next[n] 是最大的相等真前后缀长度，故 n - p ≤ next[n]</text>
+  <text x="60" y="252" font-size="13" fill="#c53030" font-weight="bold">⇒ p ≥ n - next[n] = d，所以 d 是最小周期 ∎</text>
+</svg>

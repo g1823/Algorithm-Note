@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" width="760" height="300">
+  <rect width="760" height="300" fill="#ffffff"/>
+  <text x="380" y="28" text-anchor="middle" font-size="17" font-weight="bold" fill="#222">失配后滑动模式串：j = next[j] = k，i 不动</text>
+  <!-- 主串 S -->
+  <text x="24" y="78" font-size="15" fill="#333">S:</text>
+  <line x1="60" y1="74" x2="700" y2="74" stroke="#333" stroke-width="2"/>
+  <text x="60" y="64" text-anchor="middle" font-size="13" fill="#333">0</text>
+  <text x="700" y="64" text-anchor="middle" font-size="13" fill="#333">n</text>
+  <text x="500" y="64" text-anchor="middle" font-size="13" fill="#c53030">i</text>
+  <!-- S[i-k..i-1] 段 -->
+  <rect x="440" y="68" width="60" height="12" fill="#4a90d9" opacity="0.55"/>
+  <text x="470" y="94" text-anchor="middle" font-size="12" fill="#2b6cb0">i-k</text>
+  <!-- 旧 P（虚线，失配位置） -->
+  <text x="24" y="140" font-size="14" fill="#999">P(旧):</text>
+  <line x1="260" y1="136" x2="660" y2="136" stroke="#bbb" stroke-width="1.5" stroke-dasharray="5,4"/>
+  <text x="500" y="126" text-anchor="middle" font-size="12" fill="#999">j（失配点）</text>
+  <text x="640" y="158" font-size="12" fill="#999">旧起点 i-j</text>
+  <!-- 新 P（实线，滑到 k） -->
+  <text x="24" y="210" font-size="15" fill="#333">P(新):</text>
+  <line x1="440" y1="206" x2="840" y2="206" stroke="#333" stroke-width="2"/>
+  <circle cx="440" cy="206" r="3" fill="#333"/>
+  <text x="440" y="196" text-anchor="middle" font-size="13" fill="#333">0</text>
+  <!-- 新 P 的前 k 段，与 S[i-k..i-1] 对齐 -->
+  <rect x="440" y="200" width="60" height="12" fill="#4a90d9" opacity="0.55"/>
+  <text x="500" y="196" text-anchor="middle" font-size="13" fill="#2b6cb0">k</text>
+  <!-- 续比点 P[k] -->
+  <circle cx="500" cy="206" r="4" fill="#c53030"/>
+  <text x="500" y="234" text-anchor="middle" font-size="13" fill="#c53030">P[k]</text>
+  <!-- 对齐虚线 -->
+  <line x1="440" y1="86" x2="440" y2="198" stroke="#4a90d9" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <line x1="500" y1="86" x2="500" y2="198" stroke="#4a90d9" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <!-- 说明 -->
+  <text x="380" y="270" text-anchor="middle" font-size="12" fill="#555">蓝色段 S[i-k..i-1] 与 P[0..k-1] 已相等，无需重比；下一轮直接比较 S[i] 与 P[k]</text>
+  <text x="380" y="290" text-anchor="middle" font-size="12" fill="#555">滑动距离 = j - k，主串指针 i 全程只增不减</text>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 220" width="760" height="220">
+  <rect width="760" height="220" fill="#ffffff"/>
+  <text x="380" y="28" text-anchor="middle" font-size="17" font-weight="bold" fill="#222">next[j] = k：P[0..k-1] == P[j-k..j-1]</text>
+  <!-- 模式串 P -->
+  <text x="24" y="92" font-size="15" fill="#333">P:</text>
+  <line x1="60" y1="88" x2="700" y2="88" stroke="#333" stroke-width="2"/>
+  <circle cx="60" cy="88" r="3" fill="#333"/><circle cx="700" cy="88" r="3" fill="#333"/>
+  <text x="60" y="78" text-anchor="middle" font-size="14" fill="#333">0</text>
+  <text x="700" y="78" text-anchor="middle" font-size="14" fill="#333">m</text>
+  <!-- 前缀段 [0,k) -->
+  <rect x="60" y="82" width="200" height="12" fill="#4a90d9" opacity="0.55"/>
+  <line x1="260" y1="88" x2="260" y2="88" stroke="#333"/>
+  <text x="260" y="78" text-anchor="middle" font-size="14" fill="#2b6cb0">k</text>
+  <!-- 后缀段 [j-k,j) -->
+  <rect x="470" y="82" width="200" height="12" fill="#4a90d9" opacity="0.55"/>
+  <text x="470" y="78" text-anchor="middle" font-size="14" fill="#2b6cb0">j-k</text>
+  <text x="670" y="78" text-anchor="middle" font-size="14" fill="#2b6cb0">j</text>
+  <!-- 相等标注 -->
+  <line x1="160" y1="80" x2="160" y2="120" stroke="#c53030" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <line x1="570" y1="80" x2="570" y2="120" stroke="#c53030" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <line x1="160" y1="120" x2="570" y2="120" stroke="#c53030" stroke-width="1.5"/>
+  <text x="365" y="140" text-anchor="middle" font-size="14" fill="#c53030" font-weight="bold">两段字符完全相同，长度都是 k</text>
+  <!-- 说明 -->
+  <text x="380" y="178" text-anchor="middle" font-size="13" fill="#555">k 取满足 P[0..k-1] == P[j-k..j-1] 的最大值，且 0 ≤ k &lt; j</text>
+  <text x="380" y="200" text-anchor="middle" font-size="13" fill="#555">next[0] = 0（哨兵），next[1] = 0（单字符无真前后缀）</text>
+</svg>

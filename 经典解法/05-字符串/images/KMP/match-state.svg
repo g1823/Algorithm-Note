@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 260" width="760" height="260">
+  <rect width="760" height="260" fill="#ffffff"/>
+  <text x="380" y="28" text-anchor="middle" font-size="17" font-weight="bold" fill="#222">匹配状态：S[i-j..i-1] == P[0..j-1]</text>
+  <!-- 主串 S -->
+  <text x="24" y="82" font-size="15" fill="#333">S:</text>
+  <line x1="60" y1="78" x2="700" y2="78" stroke="#333" stroke-width="2"/>
+  <text x="60" y="68" text-anchor="middle" font-size="13" fill="#333">0</text>
+  <text x="700" y="68" text-anchor="middle" font-size="13" fill="#333">n</text>
+  <!-- S 上 i-j / i 位置 -->
+  <line x1="260" y1="70" x2="260" y2="86" stroke="#c53030" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <line x1="500" y1="70" x2="500" y2="86" stroke="#c53030" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <text x="260" y="62" text-anchor="middle" font-size="13" fill="#c53030">i-j</text>
+  <text x="500" y="62" text-anchor="middle" font-size="13" fill="#c53030">i</text>
+  <!-- 已匹配段 S[i-j..i-1] -->
+  <rect x="260" y="72" width="240" height="12" fill="#48bb78" opacity="0.5"/>
+  <!-- 模式串 P，右移到 i-j 起点 -->
+  <text x="24" y="150" font-size="15" fill="#333">P:</text>
+  <line x1="260" y1="146" x2="660" y2="146" stroke="#333" stroke-width="2"/>
+  <text x="260" y="136" text-anchor="middle" font-size="13" fill="#333">0</text>
+  <text x="500" y="136" text-anchor="middle" font-size="13" fill="#c53030">j</text>
+  <text x="660" y="136" text-anchor="middle" font-size="13" fill="#333">m</text>
+  <rect x="260" y="140" width="240" height="12" fill="#48bb78" opacity="0.5"/>
+  <text x="380" y="168" text-anchor="middle" font-size="12" fill="#2f855a">P[0..j-1]（长度 j）</text>
+  <!-- 对齐虚线 -->
+  <line x1="260" y1="90" x2="260" y2="138" stroke="#999" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="500" y1="90" x2="500" y2="138" stroke="#999" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="380" y="112" text-anchor="middle" font-size="12" fill="#2f855a">已匹配 j 个字符：逐字符相等</text>
+  <!-- 失配点 -->
+  <circle cx="500" cy="78" r="4" fill="#c53030"/>
+  <circle cx="500" cy="146" r="4" fill="#c53030"/>
+  <text x="520" y="200" font-size="13" fill="#c53030">失配：S[i] ≠ P[j]，但 S 的指针 i 不回退</text>
+  <text x="380" y="232" text-anchor="middle" font-size="12" fill="#555">由 next[j]=k 知：S[i-k..i-1] == P[0..k-1]，这部分无需重比 → 直接从 S[i] 与 P[k] 续比</text>
+</svg>

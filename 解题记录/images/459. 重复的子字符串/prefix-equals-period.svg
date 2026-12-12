@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 250" width="760" height="250">
+  <rect width="760" height="250" fill="#ffffff"/>
+  <text x="380" y="28" text-anchor="middle" font-size="17" font-weight="bold" fill="#222">相等真前后缀 ⇔ 周期（证明 1）</text>
+  <!-- 字符串 S -->
+  <text x="24" y="88" font-size="15" fill="#333">S:</text>
+  <line x1="60" y1="84" x2="700" y2="84" stroke="#333" stroke-width="2"/>
+  <circle cx="60" cy="84" r="3" fill="#333"/><circle cx="700" cy="84" r="3" fill="#333"/>
+  <text x="60" y="74" text-anchor="middle" font-size="13" fill="#333">0</text>
+  <text x="700" y="74" text-anchor="middle" font-size="13" fill="#333">n</text>
+  <!-- 前缀 [0,k) 蓝色 / 后缀 [n-k,n) 蓝色 -->
+  <rect x="60" y="78" width="240" height="12" fill="#4a90d9" opacity="0.55"/>
+  <rect x="460" y="78" width="240" height="12" fill="#4a90d9" opacity="0.55"/>
+  <text x="180" y="112" text-anchor="middle" font-size="13" fill="#2b6cb0">前缀 [0, k-1]</text>
+  <text x="580" y="112" text-anchor="middle" font-size="13" fill="#2b6cb0">后缀 [n-k, n-1]</text>
+  <!-- k 与 n-k 分界 -->
+  <text x="300" y="74" text-anchor="middle" font-size="13" fill="#2b6cb0">k</text>
+  <text x="460" y="74" text-anchor="middle" font-size="13" fill="#2b6cb0">n-k</text>
+  <!-- 相等虚线 -->
+  <line x1="180" y1="120" x2="580" y2="120" stroke="#c53030" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <text x="380" y="140" text-anchor="middle" font-size="13" fill="#c53030">两段字符逐个相等（长度都是 k）</text>
+  <!-- 周期 p = n-k -->
+  <text x="24" y="186" font-size="15" fill="#333">p:</text>
+  <line x1="60" y1="182" x2="700" y2="182" stroke="#333" stroke-width="2"/>
+  <line x1="60" y1="176" x2="60" y2="188" stroke="#48bb78" stroke-width="1.5"/>
+  <line x1="460" y1="176" x2="460" y2="188" stroke="#48bb78" stroke-width="1.5"/>
+  <text x="260" y="210" text-anchor="middle" font-size="13" fill="#2f855a">p = n - k 是周期：S[i] = S[i+p]（0 ≤ i &lt; k）</text>
+  <text x="380" y="238" text-anchor="middle" font-size="12" fill="#555">令 k = next[n]，则 p = n - next[n] 就是最小周期 d</text>
+</svg>
